@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi 👋, I'm tylercoff
+## 🧪 QA Automation Engineer
+> I lead the developer relations team for Dart and Flutter. 💙
 
-<!--
-**tylercoff/tylercoff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🧰 Frameworks
+- **E2E:** Playwright, Cypress, Selenium
+- **API:** REST Assured, Postman, k6
+- **Unit:** JUnit, pytest, Vitest
+- **CI:** GitHub Actions, Jenkins
 
-Here are some ideas to get you started:
+### 💡 Philosophy
+> Tests are documentation that never lies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 Stats
+![stats](https://github-readme-stats.vercel.app/api?username=tylercoff&show_icons=true&theme=flag-india)
