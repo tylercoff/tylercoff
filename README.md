@@ -1,15 +1,16 @@
 # Hi 👋, I'm tylercoff
-## 🧪 QA Automation Engineer
-> I lead the developer relations team for Dart and Flutter. 💙
+## 📦 SDK Maintainer
+> 
 
-### 🧰 Frameworks
-- **E2E:** Playwright, Cypress, Selenium
-- **API:** REST Assured, Postman, k6
-- **Unit:** JUnit, pytest, Vitest
-- **CI:** GitHub Actions, Jenkins
+### 📚 What I maintain
+<!-- list your SDKs -->
 
-### 💡 Philosophy
-> Tests are documentation that never lies.
+### 🎯 Principles
+- Stable public APIs
+- Clear versioning & migration guides
+- Good examples over exhaustive docs
 
-### 📈 Stats
-![stats](https://github-readme-stats.vercel.app/api?username=tylercoff&show_icons=true&theme=flag-india)
+### 📈 GitHub
+![stats](https://github-readme-stats.vercel.app/api?username=tylercoff&show_icons=true&theme=material-palenight)
+
+- 📮 Email: pkainulainenhub@outlook.com
